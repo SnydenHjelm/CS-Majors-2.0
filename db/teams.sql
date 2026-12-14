@@ -13,7 +13,7 @@ INSERT INTO team (name) VALUES ("Immortals");
 INSERT INTO team (name) VALUES ("Cloud9");
 INSERT INTO team (name, alias) VALUES ("FaZe Clan", "FaZe");
 INSERT INTO team (name) VALUES ("ENCE");
-INSERT INTO team (name) VALUES ("Avangar");
+INSERT INTO team (name) VALUES ("AVANGAR");
 INSERT INTO team (name, alias) VALUES ("G2 Esports", "G2");
 INSERT INTO team (name) VALUES ("Outsiders");
 INSERT INTO team (name) VALUES ("HEROIC");
