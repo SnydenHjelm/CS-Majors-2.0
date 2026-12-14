@@ -1,0 +1,2 @@
+INSERT INTO major (code, name, host, city, country, start_date, end_date, version, champion, runner_up, mvp, mvp_rating)
+VALUES ("jon13", "Dreamhack Winter 2013", "Dreamhack", "Jönköping", "Sweden", "2013-11-28", "2013-11-30", "CS:GO", 1, 2, 1, 1.26);
